@@ -21,12 +21,15 @@ Planerat: Cloudflare Worker på `go.trythis.one`, deployas automatiskt från Git
 - 2026-11-26: `go.trythis.one` utan kortnamn visar en tom, neutral sida.
 - 2026-11-26: Kortnamn väljs själv (t.ex. `go/cv`), med slumpat kortnamn som reserv. Destinationen ska kunna ändras och länkar ska kunna tas bort.
 
+- 2026-11-27: Adminsidan (F-003) avvaktar. Ägaren funderar på en gemensam adminsida där man väljer tjänst, för alla sina tjänster på trythis.one. Länktjänsten byggs därför med ett API som en sådan sida kan använda (F-012).
+
 ## One-time actions
 - Väntar: koppla repot till Cloudflare (Workers Builds) så att varje push till main publiceras.
-- Väntar: skydda adminsidan med Cloudflare Access.
+- Väntar: skydda länktjänstens API (och senare adminsidan) med Cloudflare Access.
 
 ## Miljöns begränsningar (2026-11-26)
 - Agenten har ingen åtkomst till Cloudflare-kontot: kan testa lokalt men inte publicera eller ändra DNS/Access själv.
 
 ## Senaste
+- 2026-11-27: Adminsidan parkerad i väntan på beslut om gemensam adminsida. Körförslaget uppdaterat.
 - 2026-11-26: Första session. Agentregler, HANDOFF och backlog uppsatta. Arkitektur vald.
